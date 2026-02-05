@@ -1,0 +1,102 @@
+{
+    "0": {
+        "name": "Chilli_cercospora",
+        "description": "Penyakit bercak daun pada cabai yang disebabkan oleh jamur Cercospora, biasanya muncul pada kondisi lembab dan curah hujan tinggi."
+    },
+    "1": {
+        "name": "Chilli_healthy",
+        "description": "Tidak ada penyakit, tanaman cabai dalam kondisi sehat."
+    },
+    "2": {
+        "name": "Chilli_mites_and_trips",
+        "description": "Serangan hama tungau dan thrips pada tanaman cabai yang menyebabkan daun keriting dan pertumbuhan terhambat."
+    },
+    "3": {
+        "name": "Chilli_nutritional",
+        "description": "Gangguan nutrisi pada tanaman cabai akibat kekurangan unsur hara seperti nitrogen, fosfor, atau kalium."
+    },
+    "4": {
+        "name": "Chilli_powdery_mildew",
+        "description": "Penyakit embun tepung pada cabai yang disebabkan oleh jamur, ditandai dengan lapisan putih pada permukaan daun."
+    },
+    "5": {
+        "name": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "description": "Penyakit bercak daun abu-abu pada jagung yang disebabkan oleh jamur Cercospora zeae-maydis, berkembang pada kelembaban tinggi."
+    },
+    "6": {
+        "name": "Corn_(maize)___Common_rust_",
+        "description": "Penyakit karat daun jagung yang disebabkan oleh jamur Puccinia sorghi, muncul sebagai bercak coklat kemerahan."
+    },
+    "7": {
+        "name": "Corn_(maize)___Northern_Leaf_Blight",
+        "description": "Penyakit hawar daun jagung bagian utara akibat jamur Exserohilum turcicum, umum pada kondisi lembab."
+    },
+    "8": {
+        "name": "Corn_(maize)___healthy",
+        "description": "Tidak ada penyakit, tanaman jagung dalam kondisi sehat."
+    },
+    "9": {
+        "name": "Potato___Early_blight",
+        "description": "Penyakit hawar awal pada kentang yang disebabkan oleh jamur Alternaria solani, sering terjadi pada suhu hangat."
+    },
+    "10": {
+        "name": "Potato___Late_blight",
+        "description": "Penyakit hawar daun dan umbi kentang akibat jamur Phytophthora infestans, berkembang pada kondisi basah dan dingin."
+    },
+    "11": {
+        "name": "Potato___healthy",
+        "description": "Tidak ada penyakit, tanaman kentang dalam kondisi sehat."
+    },
+    "12": {
+        "name": "Rice_Disease___blast",
+        "description": "Penyakit blas pada padi yang disebabkan oleh jamur Magnaporthe oryzae, menyerang daun dan malai."
+    },
+    "13": {
+        "name": "Rice_Disease___blight",
+        "description": "Penyakit hawar daun bakteri pada padi akibat bakteri Xanthomonas oryzae, umum pada lahan tergenang."
+    },
+    "14": {
+        "name": "Rice_Disease___tungro",
+        "description": "Penyakit tungro pada padi yang disebabkan oleh virus dan ditularkan oleh wereng hijau."
+    },
+    "15": {
+        "name": "Tomato___Bacterial_spot",
+        "description": "Penyakit bercak bakteri pada tomat akibat bakteri Xanthomonas, muncul pada kondisi lembab."
+    },
+    "16": {
+        "name": "Tomato___Early_blight",
+        "description": "Penyakit hawar awal pada tomat yang disebabkan oleh jamur Alternaria solani."
+    },
+    "17": {
+        "name": "Tomato___Late_blight",
+        "description": "Penyakit hawar daun tomat akibat jamur Phytophthora infestans, sering terjadi pada cuaca dingin dan lembab."
+    },
+    "18": {
+        "name": "Tomato___Leaf_Mold",
+        "description": "Penyakit jamur pada daun tomat yang disebabkan oleh Passalora fulva, berkembang di lingkungan lembab."
+    },
+    "19": {
+        "name": "Tomato___Septoria_leaf_spot",
+        "description": "Penyakit bercak daun tomat yang disebabkan oleh jamur Septoria lycopersici."
+    },
+    "20": {
+        "name": "Tomato___Spider_mites_Two-spotted_spider_mite",
+        "description": "Serangan tungau laba-laba dua bercak pada tomat yang umum terjadi pada kondisi kering."
+    },
+    "21": {
+        "name": "Tomato___Target_Spot",
+        "description": "Penyakit bercak sasaran pada tomat yang disebabkan oleh jamur Corynespora cassiicola."
+    },
+    "22": {
+        "name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "description": "Penyakit virus pada tomat yang ditularkan oleh kutu kebul, menyebabkan daun menguning dan keriting."
+    },
+    "23": {
+        "name": "Tomato___Tomato_mosaic_virus",
+        "description": "Penyakit virus mosaik pada tomat yang menyebar melalui kontak mekanis."
+    },
+    "24": {
+        "name": "Tomato___healthy",
+        "description": "Tidak ada penyakit, tanaman tomat dalam kondisi sehat."
+    }
+}
